@@ -1,0 +1,6 @@
+feature_model,classifier,training_accuracy_pct,validation_accuracy_pct,source
+Smoke words,Logistic regression,82.55,75.52,Tables 13 and 14
+POS,Logistic regression,81.90,74.50,Tables 13 and 14
+BERT,Logistic regression,89.55,82.37,Tables 13 and 14
+Word2vec,Logistic regression,89.10,83.83,Tables 13 and 14
+Combined proposed,Logistic regression,90.50,85.50,Tables 13 and 14
