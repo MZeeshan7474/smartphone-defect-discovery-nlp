@@ -1,6 +1,5 @@
-# Smartphone Defect Discovery | NLP Research
+# Automated defect identification for cell phones using language context, linguistic and smoke-word models
 
-**Language context, linguistic and smoke-word models**  
 Research demonstration by Muhammad Zeeshan Younas, accompanying the 2023 article coauthored with Muhammad Shahid Iqbal Malik and Dmitry I. Ignatov in *Expert Systems with Applications*.
 
 [![Publication](https://img.shields.io/badge/Paper-Expert%20Systems%20with%20Applications-176b87)](https://doi.org/10.1016/j.eswa.2023.120236) ![Python](https://img.shields.io/badge/Python-Model%20training-3776AB) ![JavaScript](https://img.shields.io/badge/JavaScript-Browser%20inference-e4b923) ![Data](https://img.shields.io/badge/Data-Synthetic-087F8C)
