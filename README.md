@@ -68,10 +68,6 @@ python assemble.py
 | `assets/simulation-preview.svg` | Dashboard preview graphic |
 | `CITATION.cff` | Article citation metadata |
 
-## Project contributor
-
-**Muhammad Zeeshan Younas** — Project owner. The original publication has three authors, all credited in the citation below.
-
 ## Cite this article
 
 If you use this research or find the interactive simulation useful in your work, please cite the paper as follows:
