@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this demonstration, please cite the original article."
+title: "Smartphone Defect Discovery | NLP Research"
+authors:
+  - family-names: Younas
+    given-names: Muhammad Zeeshan
+preferred-citation:
+  type: article
+  title: "Automated defect identification for cell phones using language context, linguistic and smoke-word models"
+  authors:
+    - family-names: Younas
+      given-names: Muhammad Zeeshan
+    - family-names: Malik
+      given-names: Muhammad Shahid Iqbal
+    - family-names: Ignatov
+      given-names: Dmitry I.
+  journal: "Expert Systems with Applications"
+  volume: 227
+  year: 2023
+  doi: 10.1016/j.eswa.2023.120236
+  notes: "Article 120236"
