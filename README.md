@@ -74,4 +74,4 @@ If you use this research or find the interactive simulation useful in your work,
 
 Younas, M.Z., Malik, M.S.I. and Ignatov, D.I., 2023. Automated defect identification for cell phones using language context, linguistic and smoke-word models. *Expert Systems with Applications*, *227*, p.120236.
 
-[https://doi.org/10.1016/j.eswa.2023.120236](https://doi.org/10.1016/j.eswa.2023.120236)
+**Paper link (DOI):** [https://doi.org/10.1016/j.eswa.2023.120236](https://doi.org/10.1016/j.eswa.2023.120236)
